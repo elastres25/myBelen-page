@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T11:02:32.799972+00:00",
+  "updated_at": "2026-12-29T18:51:26.747674+00:00",
   "assignments": [
     {
-      "id": "48ef95b3-8dd8-494a-b0ef-8455683d1a1f",
+      "id": "943d6df8-fad1-48e4-9f83-a382b36f79bd",
       "title": "Theology 6 - 1: 10.26-10.30 Weekly CW",
       "description": "",
       "due_date": "2026-11-01",
@@ -15,7 +15,7 @@
       "course": "Theology 6 - 1"
     },
     {
-      "id": "5bf4f84e-ba1c-4e84-8198-4b1d0b5bae1a",
+      "id": "e50a8cf4-bc3d-41dc-b5bd-5f5c60a8ed53",
       "title": "Theology 6 - 3: 10.26-10.30 Weekly CW",
       "description": "",
       "due_date": "2026-11-01",
@@ -28,7 +28,7 @@
       "course": "Theology 6 - 3"
     },
     {
-      "id": "6bb5c77a-1446-4bee-b2dc-afb4eec26cbd",
+      "id": "916db8eb-7ebf-498f-93c1-d892e36ccd67",
       "title": "Theology 7 - 5: Weekly CW",
       "description": "",
       "due_date": "2026-11-01",
@@ -41,7 +41,7 @@
       "course": "Theology 7 - 5"
     },
     {
-      "id": "bc1ce1c5-cb43-41ba-b90b-aca411a190f3",
+      "id": "7568709e-2dba-4e3b-a1e4-0ef2b4b35522",
       "title": "Theology 7 - 6: Weekly CW",
       "description": "",
       "due_date": "2026-11-01",
@@ -54,7 +54,7 @@
       "course": "Theology 7 - 6"
     },
     {
-      "id": "1a1cb223-f803-4098-91e7-419527f7b70f",
+      "id": "5d459757-0907-45e2-957c-b2a1ed9fff57",
       "title": "Theology 7 - 5: 11/2 HW Gen 34 Reflection (0.75)",
       "description": "Assignment found on Showbie",
       "due_date": "2026-11-04",
@@ -67,7 +67,7 @@
       "course": "Theology 7 - 5"
     },
     {
-      "id": "0d79c0c4-8b55-4292-8a9b-ef94081cc68e",
+      "id": "722488c6-58a6-40e0-8af5-29fa24f43798",
       "title": "Theology 7 - 5: 11/4 HW Check (0.25)",
       "description": "",
       "due_date": "2026-11-04",
@@ -80,7 +80,7 @@
       "course": "Theology 7 - 5"
     },
     {
-      "id": "57d10b6a-7c01-48c9-ad2f-d2584262e10c",
+      "id": "1765c6e3-d4ba-4930-bf7f-129184b280f5",
       "title": "Theology 7 - 6: 11/2 HW Gen 34 Reflection (0.75)",
       "description": "Assignment found on Showbie",
       "due_date": "2026-11-04",
@@ -93,7 +93,7 @@
       "course": "Theology 7 - 6"
     },
     {
-      "id": "275824f3-d3c4-4372-a1ec-4105406fbe86",
+      "id": "f17f3a9e-5f21-4fd0-9519-b51f09a1ac6d",
       "title": "Theology 7 - 6: 11/4 HW Check (0.25)",
       "description": "",
       "due_date": "2026-11-04",
@@ -106,7 +106,7 @@
       "course": "Theology 7 - 6"
     },
     {
-      "id": "051a91ea-577f-483a-9a0f-19c7c546297c",
+      "id": "8dfff48d-bb01-4ce2-bd53-a1ce778dd08b",
       "title": "Theology 6 - 1: 11/5 Unit 3 Quiz",
       "description": "",
       "due_date": "2026-11-05",
@@ -119,7 +119,7 @@
       "course": "Theology 6 - 1"
     },
     {
-      "id": "6a42785c-aafd-46ae-aca2-97516e54962c",
+      "id": "c5438ef9-e385-45e9-87f4-0b71d93fe115",
       "title": "Theology 6 - 3: 11/5 Unit 3 Quiz",
       "description": "",
       "due_date": "2026-11-05",
@@ -132,7 +132,7 @@
       "course": "Theology 6 - 3"
     },
     {
-      "id": "0bd2b432-c083-4143-b598-fa28312efd86",
+      "id": "bcbc627d-0ae6-4aab-87d9-aae974d09c0c",
       "title": "Theology 7 - 5: 11/6 Unit 3 Test (4)",
       "description": "",
       "due_date": "2026-11-06",
@@ -145,7 +145,7 @@
       "course": "Theology 7 - 5"
     },
     {
-      "id": "56efef04-5eb4-4e7c-898e-56df0364e678",
+      "id": "917cb2eb-aa9e-421f-90eb-4e6bf67c20d0",
       "title": "Theology 7 - 6: 11/6 Unit 3 Test (4)",
       "description": "",
       "due_date": "2026-11-06",
@@ -158,7 +158,7 @@
       "course": "Theology 7 - 6"
     },
     {
-      "id": "292b4631-a3d1-4ab7-829b-515d959721bd",
+      "id": "d4704abe-101c-41ad-8bf0-61145ab59b16",
       "title": "Theology 6 - 1: 11.2-11.5 Weekly CW (0.25)",
       "description": "",
       "due_date": "2026-11-08",
@@ -171,7 +171,7 @@
       "course": "Theology 6 - 1"
     },
     {
-      "id": "b1817a42-c3f1-4f39-b98d-0b7bdade913f",
+      "id": "3a8e39d6-8480-479a-8f44-bf3d1dd72435",
       "title": "Theology 6 - 3: 11.2-11.5 Weekly CW (0.25)",
       "description": "",
       "due_date": "2026-11-08",
@@ -184,7 +184,7 @@
       "course": "Theology 6 - 3"
     },
     {
-      "id": "8b6a583f-921f-4a21-82c3-47ae532dcf78",
+      "id": "810beba8-0263-4017-9f1e-edb816532fed",
       "title": "Theology 7 - 5: 11.2-11.6 Weekly CW (0.25)",
       "description": "",
       "due_date": "2026-11-08",
@@ -197,7 +197,7 @@
       "course": "Theology 7 - 5"
     },
     {
-      "id": "f987909e-fe81-4682-b2a5-8025b713683c",
+      "id": "8b4cc861-31b5-4a0b-8806-8fd9691f58ae",
       "title": "Theology 7 - 6: 11.2-11.6 Weekly CW (0.25)",
       "description": "",
       "due_date": "2026-11-08",
@@ -210,7 +210,7 @@
       "course": "Theology 7 - 6"
     },
     {
-      "id": "9aa16f79-c5c6-46c8-8000-d68476886d45",
+      "id": "c4a41e52-069e-40f6-8b1d-c545603f26ce",
       "title": "Theology 6 - 1: 11/9 HW: Our Father Reflection (0.5)",
       "description": "",
       "due_date": "2026-11-09",
@@ -223,7 +223,7 @@
       "course": "Theology 6 - 1"
     },
     {
-      "id": "08b7593d-aba8-412b-a936-bb25209e1804",
+      "id": "7ef4f004-93cb-4698-b4e3-f1fe6c89d77b",
       "title": "Theology 6 - 3: 11/9 HW: Our Father Reflection (0.5)",
       "description": "",
       "due_date": "2026-11-09",
@@ -236,7 +236,7 @@
       "course": "Theology 6 - 3"
     },
     {
-      "id": "24dec3d6-c804-4bfa-bdc7-d20f9c13aaa8",
+      "id": "d5227366-6b2a-4e63-9299-23843cab2703",
       "title": "Theology 6 - 1: 11/12 HW 4.1 Reflection (0.25)",
       "description": "You will copy down and complete the Reflection prompt in your notebook. I will check in person in class on Thursday 11/12. Minimum 5-7 sentences",
       "due_date": "2026-11-12",
@@ -249,7 +249,7 @@
       "course": "Theology 6 - 1"
     },
     {
-      "id": "d63b53ca-17a6-4767-9aea-333952bf8588",
+      "id": "c6e41976-ee2e-4579-852d-36c862b6ea22",
       "title": "Theology 6 - 3: 11/12 HW 4.1 Reflection (0.25)",
       "description": "You will copy down and complete the Reflection prompt in your notebook. I will check in person in class on Thursday 11/12. Minimum 5-7 sentences",
       "due_date": "2026-11-12",
@@ -262,7 +262,7 @@
       "course": "Theology 6 - 3"
     },
     {
-      "id": "2f152274-45ef-46c3-9d85-45269e7bd3a6",
+      "id": "4838f85e-1975-4982-a8d1-ac98cfbf8647",
       "title": "Theology 6 - 1: 11.9-11.13 Weekly CW",
       "description": "",
       "due_date": "2026-11-15",
@@ -275,7 +275,7 @@
       "course": "Theology 6 - 1"
     },
     {
-      "id": "5bfad2e8-777e-475e-9e7d-ebd17343bb22",
+      "id": "5a298091-0063-4ad3-9886-212cb6a71154",
       "title": "Theology 6 - 3: 11.9-11.13 Weekly CW",
       "description": "",
       "due_date": "2026-11-15",
@@ -288,7 +288,7 @@
       "course": "Theology 6 - 3"
     },
     {
-      "id": "a757f637-93f1-4621-9c9f-356161e727da",
+      "id": "e44ceb8a-3ff7-4178-908f-6f773b5d71b8",
       "title": "Theology 7 - 5: 11.9-11.13Weekly CW",
       "description": "",
       "due_date": "2026-11-15",
@@ -301,7 +301,7 @@
       "course": "Theology 7 - 5"
     },
     {
-      "id": "9c1811a9-6de1-4e33-afd6-44e778d43595",
+      "id": "f78236ee-a9ac-4ea5-8e3e-15c3c84524a5",
       "title": "Theology 7 - 6: 11.9-11.13Weekly CW",
       "description": "",
       "due_date": "2026-11-15",
@@ -314,7 +314,7 @@
       "course": "Theology 7 - 6"
     },
     {
-      "id": "cdf8a24c-4738-4196-bec0-d38258b64954",
+      "id": "fbfe2772-e4f9-427d-a352-b03e2535d289",
       "title": "Theology 6 - 1: 11/16 HW 4.2 Reflection Prompt (0.25)",
       "description": "Mary was an ordinary teenager when God asked something huge of her: and she said YES. God didn&#8217;t wait for us to come back to Him, he became Emmanuel: God with Us! &#160;  Where might God be asking YOU to say yes this year? What makes it hard? Where do you feel God with you in your life right now?",
       "due_date": "2026-11-16",
@@ -327,7 +327,7 @@
       "course": "Theology 6 - 1"
     },
     {
-      "id": "bac02782-1c31-46b4-9f50-c6ed6b1ccc3a",
+      "id": "9b1c9c18-54c2-4a81-9272-2773eae7a0a5",
       "title": "Theology 6 - 3: 11/16 HW 4.2 Reflection Prompt (0.25)",
       "description": "Mary was an ordinary teenager when God asked something huge of her: and she said YES. God didn&#8217;t wait for us to come back to Him, he became Emmanuel: God with Us! &#160;  Where might God be asking YOU to say yes this year? What makes it hard? Where do you feel God with you in your life right now?",
       "due_date": "2026-11-16",
@@ -340,7 +340,7 @@
       "course": "Theology 6 - 3"
     },
     {
-      "id": "a530ba3d-1704-4e4f-a17d-bfc0c6d95828",
+      "id": "555e82e6-9aca-4f84-bb64-1c8bf2dc40e6",
       "title": "Theology 7 - 5: 11/17 HW Check (0.25)",
       "description": "",
       "due_date": "2026-11-17",
@@ -353,7 +353,7 @@
       "course": "Theology 7 - 5"
     },
     {
-      "id": "6d7c4f78-18c2-4cd9-9e5e-1a733872d758",
+      "id": "945ab4ff-ce71-4d6f-8e4a-1d9efc1188af",
       "title": "Theology 7 - 6: 11/17 HW Check (0.25)",
       "description": "",
       "due_date": "2026-11-17",
@@ -366,7 +366,7 @@
       "course": "Theology 7 - 6"
     },
     {
-      "id": "91e77a4e-9dd0-4cdd-a992-1dcbf91baa41",
+      "id": "04d410c4-d7a9-4616-9a1f-72336687e8bd",
       "title": "Theology 6 - 1: 11/18 HW Exploring the Life of Jesus",
       "description": "",
       "due_date": "2026-11-18",
@@ -379,7 +379,7 @@
       "course": "Theology 6 - 1"
     },
     {
-      "id": "d62bcff7-f8b3-49d6-967b-356e4babb5cf",
+      "id": "962cf63d-3f2a-4f0b-a4fb-a8102b1c71fe",
       "title": "Theology 6 - 3: 11/18 HW Exploring the Life of Jesus",
       "description": "",
       "due_date": "2026-11-18",
@@ -392,7 +392,7 @@
       "course": "Theology 6 - 3"
     },
     {
-      "id": "91841cf8-f053-48ae-9b2e-1e823e9acd3e",
+      "id": "a079184f-a883-4aa5-8822-edbcba10071f",
       "title": "Theology 6 - 1: Weekly CW",
       "description": "",
       "due_date": "2026-11-22",
@@ -405,7 +405,7 @@
       "course": "Theology 6 - 1"
     },
     {
-      "id": "a0743fe8-6fb8-499b-bf8d-2410be7c3e10",
+      "id": "91241a66-55d2-4747-88c5-fa8d69d46ee6",
       "title": "Theology 6 - 3: Weekly CW",
       "description": "",
       "due_date": "2026-11-22",
@@ -418,7 +418,7 @@
       "course": "Theology 6 - 3"
     },
     {
-      "id": "06645bec-8f84-418e-aa0c-fe37322900fa",
+      "id": "7d9c5880-e00e-484e-aa0e-a9a367caeb4f",
       "title": "Theology 7 - 5: 11.15-11.20 Weekly CW",
       "description": "",
       "due_date": "2026-11-22",
@@ -431,7 +431,7 @@
       "course": "Theology 7 - 5"
     },
     {
-      "id": "b0052566-6dd8-434d-ac92-6eab251dc1cf",
+      "id": "c4922d21-61c4-4276-b666-2373e7a9dbd4",
       "title": "Theology 7 - 6: 11.15-11.20 Weekly CW",
       "description": "",
       "due_date": "2026-11-22",
@@ -444,7 +444,7 @@
       "course": "Theology 7 - 6"
     },
     {
-      "id": "67cd6a2e-f1a1-4d20-a4d5-2223d07dabbe",
+      "id": "e45f7862-9d32-40b8-81aa-91dcc52ce420",
       "title": "Theology 7 - 6: 11.23-11.27 Weekly CW",
       "description": "",
       "due_date": "2026-11-29",
@@ -457,7 +457,7 @@
       "course": "Theology 7 - 6"
     },
     {
-      "id": "cc9ab583-3715-4bd5-8ea7-308612d24656",
+      "id": "52c9e901-8180-4f2f-81cf-49e51fe2b861",
       "title": "Theology 6 - 1: 12/7 Holy Spirit Homework (0.5)",
       "description": "Complete the Handout on Showbie",
       "due_date": "2026-12-07",
@@ -470,7 +470,7 @@
       "course": "Theology 6 - 1"
     },
     {
-      "id": "e7feb79c-c277-4bd4-aed0-626ac222579e",
+      "id": "0fcc1a32-36c9-4f36-888a-9d73753d1d74",
       "title": "Theology 6 - 3: 12/7 Holy Spirit Homework (0.5)",
       "description": "Complete the Handout on Showbie",
       "due_date": "2026-12-07",
@@ -483,7 +483,7 @@
       "course": "Theology 6 - 3"
     },
     {
-      "id": "c9d8e3f9-7a13-434a-ae7b-35f796d66a2c",
+      "id": "623f9904-7699-4d0a-a841-5ba01eb70f50",
       "title": "Theology 7 - 5: 12/8 Semester 1 Notebook Check (1)",
       "description": "",
       "due_date": "2026-12-08",
@@ -496,7 +496,7 @@
       "course": "Theology 7 - 5"
     },
     {
-      "id": "c71cc2b7-2ae6-4ee2-a9a6-a9581c9337fd",
+      "id": "73ff5521-51c2-4832-9e33-853ba78daf10",
       "title": "Theology 7 - 5: 12/8 Unit 4 Exodus Test (4)",
       "description": "",
       "due_date": "2026-12-08",
@@ -509,7 +509,7 @@
       "course": "Theology 7 - 5"
     },
     {
-      "id": "d833eca6-9223-42eb-a14f-94fabdc9a4a1",
+      "id": "b9010e35-bdcb-4aeb-b59b-a3bf6163b7c4",
       "title": "Theology 7 - 6: 12/8 Semester 1 Notebook Check (1)",
       "description": "",
       "due_date": "2026-12-08",
@@ -522,7 +522,7 @@
       "course": "Theology 7 - 6"
     },
     {
-      "id": "50403839-6ca1-4927-a9dd-2f2ebfd13843",
+      "id": "b2c0efb3-87e6-47d6-9b45-a950cc1e5076",
       "title": "Theology 7 - 6: 12/8 Unit 4 Exodus Test (4)",
       "description": "",
       "due_date": "2026-12-08",
@@ -535,7 +535,7 @@
       "course": "Theology 7 - 6"
     },
     {
-      "id": "758703e1-6daa-4edf-95fe-f7c3e85114bb",
+      "id": "d380d071-7c73-4980-8752-2b66531f24ed",
       "title": "Theology 6 - 1: 12/11 Notebook Check (1)",
       "description": "",
       "due_date": "2026-12-11",
@@ -548,7 +548,7 @@
       "course": "Theology 6 - 1"
     },
     {
-      "id": "e1f4c782-4683-4f66-9e59-1d06c6ff76e7",
+      "id": "a70542ff-b0e9-4f5e-9dd9-82eaf16fdbca",
       "title": "Theology 6 - 1: 12/11 Unit 4, 5 Test (4)",
       "description": "",
       "due_date": "2026-12-11",
@@ -561,7 +561,7 @@
       "course": "Theology 6 - 1"
     },
     {
-      "id": "b0e8ab0b-81b2-4e72-a35e-844d7f51fe62",
+      "id": "7ff2b077-0ee2-478c-9f73-1b8ebe704a9d",
       "title": "Theology 6 - 3: 12/11 Notebook Check (1)",
       "description": "",
       "due_date": "2026-12-11",
@@ -574,7 +574,7 @@
       "course": "Theology 6 - 3"
     },
     {
-      "id": "4b9884c7-d739-4290-bce0-c549c8fe7f76",
+      "id": "3f3a0c36-e0e1-463a-8984-a70a8be253b4",
       "title": "Theology 6 - 3: 12/11 Unit 4, 5 Test (4)",
       "description": "",
       "due_date": "2026-12-11",
@@ -587,7 +587,7 @@
       "course": "Theology 6 - 3"
     },
     {
-      "id": "1e0de1b7-8ed4-4aae-8b40-b0404cc40d65",
+      "id": "7d9c9be7-3c4d-42b7-9bcb-0a7ed3278a76",
       "title": "Theology 7 - 5: 12/11 Reflection 3 (2)",
       "description": "The question: How has your understanding of God, and of what faith means, changed this semester? &#160; This semester you met God in a lot of stories: Creation, the Fall, Noah, Abraham, Joseph, Moses, the plagues, the Passover, the Red Sea, Sinai, and the golden calf. Some of them may have changed how you understand God. Others may have made something you already believed clearer or deeper. Both count. &#160; Your reflection must:  Pick three stories or moments from Scripture that we studied this semester. Use at least two different units. For each one, explain before and now. Before: how did you understand God, or what did you think faith was? Now: what do you understand differently because of this story? Name a specific detail from the story, not just its title. End with three moral lessons from this semester that you're walking away with. For each one, say where it shows up in your life right now: at home, on your team, with friends, online, or in your prayer life.  Length: About one paragraph per story, plus a closing paragraph for your three lessons. (Should be at least 300 words)",
       "due_date": "2026-12-11",
@@ -600,7 +600,7 @@
       "course": "Theology 7 - 5"
     },
     {
-      "id": "42e145ca-fdf9-4ea5-98c0-415691ce7748",
+      "id": "89e56bd6-d502-4426-bf0d-d75d57fcd13c",
       "title": "Theology 7 - 6: 12/11 Reflection 3 (2)",
       "description": "The question: How has your understanding of God, and of what faith means, changed this semester? &#160; This semester you met God in a lot of stories: Creation, the Fall, Noah, Abraham, Joseph, Moses, the plagues, the Passover, the Red Sea, Sinai, and the golden calf. Some of them may have changed how you understand God. Others may have made something you already believed clearer or deeper. Both count. &#160; Your reflection must:  Pick three stories or moments from Scripture that we studied this semester. Use at least two different units. For each one, explain before and now. Before: how did you understand God, or what did you think faith was? Now: what do you understand differently because of this story? Name a specific detail from the story, not just its title. End with three moral lessons from this semester that you're walking away with. For each one, say where it shows up in your life right now: at home, on your team, with friends, online, or in your prayer life.  Length: About one paragraph per story, plus a closing paragraph for your three lessons. (Should be at least 300 words)",
       "due_date": "2026-12-11",
